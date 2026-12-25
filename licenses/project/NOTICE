@@ -1,0 +1,65 @@
+Mug Smashers AGA 0.9.2 (beta)
+An unofficial port of the arcade game Mug Smashers to the Amiga 1200 and other AGA Amigas.
+
+The port's own code and documents are licensed under the GNU General Public License,
+version 3 or (at your option) any later version (GPL-3.0-or-later; the file LICENSE in
+the source repository).
+
+The arcade game's graphics, sound and program are not part of the source repository. The
+game disks are built from the builder's own copy of the arcade ROM set and are for the
+builder's own use only: do not share them. This project is not affiliated with or endorsed
+by the owners of Mug Smashers; the game's name, characters and content belong to their
+respective owners.
+
+
+Third-party code in the source repository and in the built game
+---------------------------------------------------------------
+
+1. Shrinkler's 68000 decompressor: src/hal/shr.s, copied unchanged from Shrinkler's
+   decrunchers/ShrinklerDecompress.S. Used by the game and by the hard-drive install.
+
+   Copyright 1999-2022 Aske Simon Christensen.
+
+   The code herein is free to use, in whole or in part,
+   modified or as is, for any legal purpose.
+
+   No warranties of any kind are given as to its behavior
+   or suitability.
+
+2. unzx0_68000, the ZX0 decompressor for the 68000: included unchanged by src/boot/lpic.s
+   (the loading picture), and in an altered form in src/hal/gfx.s (gfx_unzx0, marked so in
+   its comments). Used by the game.
+
+   Copyright (c) 2021 Emmanuel Marty
+
+   This software is provided 'as-is', without any express or implied warranty. In
+   no event will the authors be held liable for any damages arising from the use of
+   this software.
+
+   Permission is granted to anyone to use this software for any purpose, including
+   commercial applications, and to alter it and redistribute it freely, subject to
+   the following restrictions:
+
+   1.  The origin of this software must not be misrepresented; you must not claim
+       that you wrote the original software. If you use this software in a product,
+       an acknowledgment in the product documentation would be appreciated but is
+       not required.
+
+   2.  Altered source versions must be plainly marked as such, and must not be
+       misrepresented as being the original software.
+
+   3.  This notice may not be removed or altered from any source distribution.
+
+3. ymfm, the Yamaha FM sound chip models: tools/ext/ymfm (a build tool; not in the game).
+   Copyright (c) 2021, Aaron Giles. BSD 3-Clause License: tools/ext/ymfm/LICENSE.
+
+
+Tools the build downloads (tools/setup.sh) or expects installed; not in the repository
+---------------------------------------------------------------------------------------
+
+- vasm and vlink, the assembler and linker: Volker Barthelmann and Frank Wille.
+- Shrinkler, the packer: Aske Simon Christensen.
+- ZX0, the packer: Einar Saukas (BSD 3-Clause License).
+- PUAE (libretro-uae), the Amiga emulator core of the automated tests (GPL 2.0).
+- MAME, installed by the builder: the reference the port is checked against.
+- WHDLoad by Bert Jahn: the hard-drive install runs under it; it is not included.
