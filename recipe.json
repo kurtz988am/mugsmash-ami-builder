@@ -1,7 +1,7 @@
 {
  "about": {
   "name": "Mug Smashers AGA",
-  "version": "0.9.2 (beta)",
+  "version": "0.9.3 (beta)",
   "licence": "GPL-3.0-or-later",
   "text": "An unofficial port of the arcade game Mug Smashers to the Amiga 1200 and other AGA Amigas with at least 1 MB of fast RAM. This page builds the port's three game disks, its WHDLoad install floppy and the same install as an LhA archive from your own copy of the arcade's ROM set (MAME's mugsmash: 15 files, loose or in a zip archive), here in your browser: your files are not sent anywhere. With the right files the disks are identical to the release's. The first build takes about 15 minutes on a recent computer; the page keeps its work in your browser, so a later build takes about a minute. Tested in Chrome and Firefox. This project is not affiliated with or endorsed by the owners of Mug Smashers.",
   "links": [
@@ -542,13 +542,13 @@
   {
    "path": "out/MugSmashers_d1.adf",
    "name": "MugSmashers_d1.adf",
-   "sha1": "88b16772ec169f644156d8602d058ea4ce329ee6",
+   "sha1": "b77c5f7ddf7fd4a366b12a3d03037be2a9888291",
    "what": "game disk 1 of 3"
   },
   {
    "path": "out/MugSmashers_d2.adf",
    "name": "MugSmashers_d2.adf",
-   "sha1": "1a34b27e1cc0cd947757179a12dd1770c3426950",
+   "sha1": "c9cdbb1a067392f2be64620d164398e781bd6f7c",
    "what": "game disk 2 of 3"
   },
   {
@@ -560,13 +560,13 @@
   {
    "path": "out/MugSmashers_inst.adf",
    "name": "MugSmashers_inst.adf",
-   "sha1": "908d01f4e4c7903ec54e891c905923b6d2d1f6c6",
+   "sha1": "7da5678e5dc80deefbd719fbfd464c6e63c10d9a",
    "what": "the WHDLoad install floppy"
   },
   {
    "path": "out/MugSmashers_inst.lha",
    "name": "MugSmashers_inst.lha",
-   "sha1": "f79cf185ffff38f36cbcee3fb8d6ffd3860463b5",
+   "sha1": "7171d14cde9e1a90971c4de3de6c508609113146",
    "what": "the same install as a plain LhA archive (for a hard drive or an emulator's folder)"
   }
  ],

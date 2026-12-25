@@ -178,7 +178,7 @@
   },
   "licenses/project/NOTICE": {
    "bytes": 3120,
-   "sha256": "dc30f71c02c50c80ea9fc38faa79dcb6601f0ccc50cb57c00a85fdcb04a31d71"
+   "sha256": "41741a1220e511446cb0de3176efa824299960643b78a59ae1dc093ca7b9f4da"
   },
   "licenses/project/tools/ext/ymfm/LICENSE": {
    "bytes": 1519,
@@ -250,7 +250,7 @@
   },
   "recipe.json": {
    "bytes": 22430,
-   "sha256": "9353e83a40193b8a67d6e7f6c5399a20ae0111340646d492aa05f933daf2bb21"
+   "sha256": "e94daed5ee573889400fb245e2384c0fbede6dd4676e0fa813758697bde24b9b"
   },
   "style.css": {
    "bytes": 1499,
@@ -269,8 +269,8 @@
    "sha256": "92cec05134da785ed35b6d9bd7a6f7cfb97bf3fa8823dde8ca55ff57cd73254d"
   },
   "tree.zip": {
-   "bytes": 1666272,
-   "sha256": "d36151c2f68a19f9ff3e49d6b34d166226f7010d368ae15a908e35922a93bd5c"
+   "bytes": 1669159,
+   "sha256": "79165503464d8666e1e6315e5d44e854a89ce71cc26f76638096eaa2aece23de"
   },
   "vasm.json": {
    "bytes": 2052,
